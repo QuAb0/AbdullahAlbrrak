@@ -145,12 +145,12 @@ nav.main a.active{background:var(--ink);color:#fff}
 .yr h3{font-size:18px;font-weight:700;margin-top:6px}
 
 /* clients */
-.orgs{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
+.orgs{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--gap)}
 .partner{background:var(--card);border-radius:22px;padding:18px 16px 16px;display:grid;gap:10px;text-align:center;align-content:start;transition:transform .35s var(--ease),box-shadow .35s}
 .partner:hover{transform:translateY(-5px);box-shadow:0 20px 40px -24px rgba(18,19,23,.35)}
 .partner .lg{aspect-ratio:16/10;display:grid;place-items:center}
-.partner .lg img{display:block;height:auto;max-height:84%;width:50%;object-fit:contain}
-.partner b{font-weight:700;font-size:14px;line-height:1.55;color:var(--text);padding-top:10px;border-top:1px solid var(--line)}
+.partner .lg img{display:block;height:auto;max-height:78%;width:68%;object-fit:contain}
+.partner b{font-weight:700;font-size:13px;line-height:1.55;color:var(--text);padding-top:10px;border-top:1px solid var(--line)}
 .partner .sector{display:block;margin-top:-6px;font-size:12px;color:var(--muted);border:0;padding:0}
 
 /* works */
@@ -376,6 +376,33 @@ footer nav a:hover{color:var(--accent)}
   .c-main{min-height:0;padding:28px 22px}
   .ch{padding:16px 18px}
 }
+
+/* polish: video list */
+.vgrid .vcard.has-vid{min-height:300px}.vgrid .v-big{min-height:420px}
+.vlist-h{display:flex;align-items:baseline;justify-content:space-between;margin:34px 4px 12px}
+.vlist-h b{font-family:var(--font-display);font-weight:800;font-size:24px}
+.vlist-h span{font-size:13px;color:var(--muted)}
+.vlist{padding:6px 0;overflow:hidden}
+.vrow{display:grid;grid-template-columns:56px 1fr auto auto;align-items:center;gap:18px;padding:18px 26px;border-top:1px solid var(--line);transition:background .25s}
+.vrow:first-child{border-top:0}
+.vrow:hover{background:#f6f7f9}
+.vrow.hide{display:none}
+.vr-n{font-family:var(--font-display);font-weight:700;font-size:15px;color:var(--muted);direction:ltr;text-align:right}
+.vr-t b{display:block;font-weight:700;font-size:16.5px;line-height:1.5}
+.vr-t small{display:block;font-size:13px;color:var(--muted)}
+.vr-c{font-size:12px;font-weight:500;padding:5px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.vr-go{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--text);white-space:nowrap}
+.vr-go svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .3s var(--ease)}
+.vrow:hover .vr-go{color:var(--accent)}.vrow:hover .vr-go svg{transform:rotate(45deg)}
+@media (max-width:640px){.vrow{grid-template-columns:34px 1fr auto;gap:10px;padding:14px 16px}.vr-c{display:none}.vr-go{font-size:0;gap:0}.vr-t b{font-size:14px}.vr-t small{font-size:11.5px}.vlist-h b{font-size:19px}.vgrid .vcard.has-vid{min-height:200px}.vgrid .v-big{min-height:260px}}
+/* polish: featured poster */
+.poster.p-feat{grid-column:span 6;grid-row:span 2;display:flex;flex-direction:column}
+.poster.p-feat .pimg{flex:1;aspect-ratio:auto;min-height:0}
+@media (max-width:980px){.poster.p-feat{grid-column:span 12;grid-row:auto}.poster.p-feat .pimg{aspect-ratio:4/5;flex:none}}
+@media (max-width:980px){.orgs{grid-template-columns:repeat(3,1fr)!important}}
+@media (max-width:640px){.orgs{grid-template-columns:repeat(2,1fr)!important}}
+/* polish: contact */
+.ch b{overflow-wrap:normal;white-space:nowrap;font-size:clamp(13px,1.25vw,16px)}
 </style>
 </head>
 <body>
@@ -487,60 +514,15 @@ footer nav a:hover{color:var(--accent)}
       <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
       <span class="v-info"><b>برومو افتتاح الدخيني للعود</b><small>الدخيني للعود</small></span>
     </a>
-    <a class="card ink vcard s4 rv" data-c="promo" href="https://drive.google.com/file/d/1L_tp0GKGV6iQYR8LhhweXXaHtVpWX_eB/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">برومو</span><span class="v-n">02</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>أكاديمية باتي قول</b><small>جمعية همم شبابية</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="events" href="https://drive.google.com/file/d/1RfSEP0joi4vgHcvPLqxKgrqdPju2yGNZ/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">فعاليات</span><span class="v-n">03</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>برومو الحفل الختامي</b><small>نادي نماء الصيفي</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="events" href="https://drive.google.com/file/d/1NpcmfnKs6d4t_EUk2A_wAzGUunBi_rS5/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">فعاليات</span><span class="v-n">04</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>برومو نهائي البطولات الرياضية</b><small>نادي نماء الصيفي</small></span>
-    </a>
     <a class="card ink vcard s4 rv has-vid" data-c="events" href="videos/king-khalid.mp4" data-video="videos/king-khalid/index.m3u8" data-mp4="videos/king-khalid.mp4" style="--cover:url('videos/king-khalid.jpg')">
       <span class="v-top"><span class="chip">فعاليات</span><span class="v-n">05</span></span>
       <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
       <span class="v-info"><b>برومو زيارة مؤسسة الملك خالد</b></span>
     </a>
-    <a class="card ink vcard s4 rv" data-c="events" href="https://drive.google.com/file/d/1LGpQr2LrQ9-FLsjjpQPPp8BmMwelWXzb/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">فعاليات</span><span class="v-n">06</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>برومو حفل الأنشطة 1447</b><small>مدرسة عثمان بن عفان بالدلم</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="events" href="https://drive.google.com/file/d/1W_5GKBKzAzZ2fymvtR8ePTYf_v80Twtm/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">فعاليات</span><span class="v-n">07</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>برومو تكريم الحلقات 1447</b><small>جامع الأميرة لطيفة</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="events" href="https://drive.google.com/file/d/14bZNS9OeIw1aKFHgYM1_oxIKSKkmO3_D/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">فعاليات</span><span class="v-n">08</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>برومو حفل التخرج 1447</b><small>مدارس النخبة الأهلية - الخرج</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="promo" href="https://drive.google.com/file/d/1JnSZ_-PXhtifqHHNTpZONEKkF1ZaUzWp/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">برومو</span><span class="v-n">09</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>برومو افتتاح مرفأ الإتمام 1447</b><small>مرفأ الإتمام للخدمات العامة</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="events" href="https://drive.google.com/file/d/1jBffYQaRf6X9CZStgZblWjASYPGYVxSS/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">فعاليات</span><span class="v-n">10</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>الحفل الختامي</b></span>
-    </a>
     <a class="card ink vcard s4 rv has-vid" data-c="eid" href="videos/eid-hemam.mp4" data-video="videos/eid-hemam/index.m3u8" data-mp4="videos/eid-hemam.mp4" style="--cover:url('videos/eid-hemam.jpg')">
       <span class="v-top"><span class="chip">معايدات</span><span class="v-n">11</span></span>
       <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
       <span class="v-info"><b>المعايدة بمصلى العيد بحي الفلاح 1447</b><small>جمعية همم شبابية</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="eid" href="https://drive.google.com/file/d/18oWD36C9ZkPgWZpQKJ8kIrFqgZeSroJc/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">معايدات</span><span class="v-n">12</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>معايدة همم 1447</b><small>جمعية همم شبابية</small></span>
     </a>
     <a class="card ink vcard s4 rv has-vid" data-c="shops" href="videos/khazra.mp4" data-video="videos/khazra/index.m3u8" data-mp4="videos/khazra.mp4" style="--cover:url('videos/khazra.jpg')">
       <span class="v-top"><span class="chip">تصوير تجاري</span><span class="v-n">13</span></span>
@@ -552,26 +534,22 @@ footer nav a:hover{color:var(--accent)}
       <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
       <span class="v-info"><b>تصوير عتمة</b><small>عتمة</small></span>
     </a>
-    <a class="card ink vcard s4 rv" data-c="shops" href="https://drive.google.com/file/d/1pKdDEbUlMKD7_pUkegYYjYqQeUQeocl9/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">تصوير تجاري</span><span class="v-n">15</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>تصوير أقحوان</b><small>أقحوان</small></span>
-    </a>
-    <a class="card ink vcard s4 rv" data-c="shops" href="https://drive.google.com/file/d/1_w4z5Sog_wUWWezs0pV4HnoIyQn-w2QD/view" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">تصوير تجاري</span><span class="v-n">16</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>تصوير نقوش</b><small>نقوش</small></span>
-    </a>
-    <a class="card accent vcard s6 rv" data-c="air" href="https://drive.google.com/drive/folders/12ZF02UucMg5_n0vzic1Aqisutygq3bAv" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">تصوير جوي</span><span class="v-n">17</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>تصوير جوي — ختمة جامع لطيفة 1447</b><small>جامع الأميرة لطيفة</small></span>
-    </a>
-    <a class="card accent vcard s6 rv" data-c="air" href="https://drive.google.com/drive/folders/1mzDImY6IlW0YCx_MvWRm1cqDgtyx4WEm" target="_blank" rel="noopener">
-      <span class="v-top"><span class="chip">تصوير جوي</span><span class="v-n">18</span></span>
-      <span class="v-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      <span class="v-info"><b>تصوير جوي — جامع بن خنين</b></span>
-    </a>
+  </div>
+  <div class="vlist-h rv"><b>مزيد من الأعمال</b><span>13 مقطع</span></div>
+  <div class="card vlist">
+    <a class="vrow rv" data-c="promo" href="https://drive.google.com/file/d/1L_tp0GKGV6iQYR8LhhweXXaHtVpWX_eB/view" target="_blank" rel="noopener"><span class="vr-n">02</span><span class="vr-t"><b>أكاديمية باتي قول</b><small>جمعية همم شبابية</small></span><span class="vr-c">برومو</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="events" href="https://drive.google.com/file/d/1RfSEP0joi4vgHcvPLqxKgrqdPju2yGNZ/view" target="_blank" rel="noopener"><span class="vr-n">03</span><span class="vr-t"><b>برومو الحفل الختامي</b><small>نادي نماء الصيفي</small></span><span class="vr-c">فعاليات</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="events" href="https://drive.google.com/file/d/1NpcmfnKs6d4t_EUk2A_wAzGUunBi_rS5/view" target="_blank" rel="noopener"><span class="vr-n">04</span><span class="vr-t"><b>برومو نهائي البطولات الرياضية</b><small>نادي نماء الصيفي</small></span><span class="vr-c">فعاليات</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="events" href="https://drive.google.com/file/d/1LGpQr2LrQ9-FLsjjpQPPp8BmMwelWXzb/view" target="_blank" rel="noopener"><span class="vr-n">06</span><span class="vr-t"><b>برومو حفل الأنشطة 1447</b><small>مدرسة عثمان بن عفان بالدلم</small></span><span class="vr-c">فعاليات</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="events" href="https://drive.google.com/file/d/1W_5GKBKzAzZ2fymvtR8ePTYf_v80Twtm/view" target="_blank" rel="noopener"><span class="vr-n">07</span><span class="vr-t"><b>برومو تكريم الحلقات 1447</b><small>جامع الأميرة لطيفة</small></span><span class="vr-c">فعاليات</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="events" href="https://drive.google.com/file/d/14bZNS9OeIw1aKFHgYM1_oxIKSKkmO3_D/view" target="_blank" rel="noopener"><span class="vr-n">08</span><span class="vr-t"><b>برومو حفل التخرج 1447</b><small>مدارس النخبة الأهلية - الخرج</small></span><span class="vr-c">فعاليات</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="promo" href="https://drive.google.com/file/d/1JnSZ_-PXhtifqHHNTpZONEKkF1ZaUzWp/view" target="_blank" rel="noopener"><span class="vr-n">09</span><span class="vr-t"><b>برومو افتتاح مرفأ الإتمام 1447</b><small>مرفأ الإتمام للخدمات العامة</small></span><span class="vr-c">برومو</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="events" href="https://drive.google.com/file/d/1jBffYQaRf6X9CZStgZblWjASYPGYVxSS/view" target="_blank" rel="noopener"><span class="vr-n">10</span><span class="vr-t"><b>الحفل الختامي</b><small></small></span><span class="vr-c">فعاليات</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="eid" href="https://drive.google.com/file/d/18oWD36C9ZkPgWZpQKJ8kIrFqgZeSroJc/view" target="_blank" rel="noopener"><span class="vr-n">12</span><span class="vr-t"><b>معايدة همم 1447</b><small>جمعية همم شبابية</small></span><span class="vr-c">معايدات</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="shops" href="https://drive.google.com/file/d/1pKdDEbUlMKD7_pUkegYYjYqQeUQeocl9/view" target="_blank" rel="noopener"><span class="vr-n">15</span><span class="vr-t"><b>تصوير أقحوان</b><small>أقحوان</small></span><span class="vr-c">تصوير تجاري</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="shops" href="https://drive.google.com/file/d/1_w4z5Sog_wUWWezs0pV4HnoIyQn-w2QD/view" target="_blank" rel="noopener"><span class="vr-n">16</span><span class="vr-t"><b>تصوير نقوش</b><small>نقوش</small></span><span class="vr-c">تصوير تجاري</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="air" href="https://drive.google.com/drive/folders/12ZF02UucMg5_n0vzic1Aqisutygq3bAv" target="_blank" rel="noopener"><span class="vr-n">17</span><span class="vr-t"><b>تصوير جوي — ختمة جامع لطيفة 1447</b><small>جامع الأميرة لطيفة</small></span><span class="vr-c">تصوير جوي</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
+    <a class="vrow rv" data-c="air" href="https://drive.google.com/drive/folders/1mzDImY6IlW0YCx_MvWRm1cqDgtyx4WEm" target="_blank" rel="noopener"><span class="vr-n">18</span><span class="vr-t"><b>تصوير جوي — جامع بن خنين</b><small></small></span><span class="vr-c">تصوير جوي</span><span class="vr-go">مشاهدة<svg viewBox="0 0 24 24"><path d="M17 7L7 17M7 7v10h10"/></svg></span></a>
   </div>
 </div>
 
@@ -579,7 +557,7 @@ footer nav a:hover{color:var(--accent)}
 <div class="sec" id="designs">
   <div class="sec-h rv"><div><span class="kicker">ملف الأعمال</span><h2>التصــاميم</h2></div><p>اضغط على أي تصميم لعرضه بالحجم الكامل.</p></div>
   <div class="grid">
-    <figure class="poster s3 rv" data-lb data-full="designs/banoon-platform.jpg" data-t="منصة بناة القيم" data-c="جمعية بنون لتنمية الطفل"><div class="pimg"><img src="designs/banoon-platform-t.jpg" alt="منصة بناة القيم" loading="lazy"></div><figcaption><b>منصة بناة القيم</b><small>جمعية بنون لتنمية الطفل</small></figcaption></figure>
+    <figure class="poster s3 p-feat rv" data-lb data-full="designs/banoon-platform.jpg" data-t="منصة بناة القيم" data-c="جمعية بنون لتنمية الطفل"><div class="pimg"><img src="designs/banoon-platform.jpg" alt="منصة بناة القيم" loading="lazy"></div><figcaption><b>منصة بناة القيم</b><small>جمعية بنون لتنمية الطفل</small></figcaption></figure>
     <figure class="poster s3 rv" data-lb data-full="designs/latifa-halaqat.jpg" data-t="حلقات جامع الأميرة لطيفة" data-c="جمعية تحفيظ القرآن الكريم بالدلم"><div class="pimg"><img src="designs/latifa-halaqat-t.jpg" alt="حلقات جامع الأميرة لطيفة" loading="lazy"></div><figcaption><b>حلقات جامع الأميرة لطيفة</b><small>جمعية تحفيظ القرآن الكريم بالدلم</small></figcaption></figure>
     <figure class="poster s3 rv" data-lb data-full="designs/thamra-creators.jpg" data-t="استقطاب المبدعين" data-c="مبادرة ثمرة"><div class="pimg"><img src="designs/thamra-creators-t.jpg" alt="استقطاب المبدعين" loading="lazy"></div><figcaption><b>استقطاب المبدعين</b><small>مبادرة ثمرة</small></figcaption></figure>
     <figure class="poster s3 rv" data-lb data-full="designs/law-day.jpg" data-t="اليوم العالمي للقانون" data-c="مبادرة ثمرة"><div class="pimg"><img src="designs/law-day-t.jpg" alt="اليوم العالمي للقانون" loading="lazy"></div><figcaption><b>اليوم العالمي للقانون</b><small>مبادرة ثمرة</small></figcaption></figure>
@@ -715,7 +693,7 @@ footer nav a:hover{color:var(--accent)}
 
 
   /* video filters */
-  var vf=$$('.vfilters button'), vc=$$('.vcard');
+  var vf=$$('.vfilters button'), vc=$$('.vcard,.vrow');
   vf.forEach(function(b){ b.addEventListener('click',function(){
     vf.forEach(function(x){ x.setAttribute('aria-pressed', x===b?'true':'false'); });
     vc.forEach(function(c){ c.classList.toggle('hide', b.dataset.f!=='all' && c.dataset.c!==b.dataset.f); c.classList.remove('pre'); });
